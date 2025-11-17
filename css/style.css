@@ -1,0 +1,39 @@
+/*Slider general */
+#sidebar {
+    width: 280px;
+    height: 100vh;
+    background-color: #3a3a3a;
+    color: white;
+    position: fixed;
+    top: 0;
+    left: 0;
+} 
+
+/*Imagen*/
+.profile-pic img{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+}
+/*Botones del menu*/
+#sidebar .nav-link{
+    color: white;
+    padding: 15px;
+    border-radius: 8px;
+    cursor: pointer;
+    text-align: center;
+    border-left: 4px solid transparent;
+    transition: 0.3s;
+    font-size: 16px;
+}
+/*Hover*/
+#sidebar .nav-link:hover{
+    background: #505050; /*Cuando se selecciona se le asigna un color*/
+}
+/*Activo*/
+#sidebar .nav-link.active{
+    background: #ffffff22;
+    border-left: 8px solid #ffffff;
+}
+
+/*Slider Fin */
